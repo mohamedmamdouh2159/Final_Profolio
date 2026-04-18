@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mohamed Mamdouh — Portfolio</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ── NAV ── -->
+    <nav>
+      <a href="#" class="nav-logo">MM_ALI</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#training">Training</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div style="display: flex; align-items: center; gap: 1rem">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <span class="theme-icon">🌙</span>
+        </button>
+        <div class="hamburger"><span></span><span></span><span></span></div>
+      </div>
+    </nav>
+
+    <!-- ── HERO ── -->
+    <div class="hero" id="about">
+      <div class="hero-content">
+        <div class="hero-tag">
+          <span class="dot"></span>
+          <span id="typed-tag"></span>
+        </div>
+        <h1>Mohamed<br /><span class="accent">Mamdouh</span></h1>
+        <p class="hero-sub">
+          Computer &amp; Systems Engineering student building clean, scalable
+          software — from Android apps to full-stack web platforms.
+        </p>
+        <div class="hero-btns">
+          <a class="btn btn-primary" href="#projects">View Projects</a>
+          <a
+            class="btn btn-outline"
+            href="https://github.com/mohamedmamdouh2159"
+            target="_blank"
+            >GitHub</a
+          >
+          <a
+            class="btn btn-outline"
+            href="https://www.linkedin.com/in/mohamed-mamdouh-6405a9299/"
+            target="_blank"
+            >LinkedIn</a
+          >
+        </div>
+        <div class="stats">
+          <div>
+            <div class="stat-num">5+</div>
+            <div class="stat-label">Projects</div>
+          </div>
+          <div>
+            <div class="stat-num">3.1</div>
+            <div class="stat-label">GPA / 4.0</div>
+          </div>
+          <div>
+            <div class="stat-num">30+</div>
+            <div class="stat-label">Lab Hours</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Profile Photo -->
+      <div class="hero-photo">
+        <div class="photo-ring">
+          <img
+            src="myPhoto_1.png"
+            alt="Mohamed Mamdouh"
+            class="profile-img"
+            onerror="
+              this.style.display = 'none';
+              this.nextElementSibling.style.display = 'flex';
+            "
+          />
+          <div class="profile-fallback">MM</div>
+        </div>
+      </div>
+    </div>
+
+    <section id="skills">
+      <div class="reveal">
+        <div class="section-tag"></div>
+        <div class="section-title">Technical Skills</div>
+        <p class="section-sub">Languages, tools, and frameworks I work with.</p>
+      </div>
+      <div class="skills-categories reveal">
+        <div class="skill-group">
+          <div class="skill-group-label">Languages</div>
+          <div class="skills-grid">
+            <span class="skill-tag hot">Kotlin</span>
+            <span class="skill-tag hot">Java</span>
+            <span class="skill-tag hot">C++</span>
+            <span class="skill-tag hot">JavaScript</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">SQL</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-group-label">Mobile</div>
+          <div class="skills-grid">
+            <span class="skill-tag hot">Android Studio</span>
+            <span class="skill-tag hot">Jetpack Compose</span>
+            <span class="skill-tag">XML / UI</span>
+            <span class="skill-tag">MVVM</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-group-label">Web</div>
+          <div class="skills-grid">
+            <span class="skill-tag hot">HTML / CSS</span>
+            <span class="skill-tag">REST APIs</span>
+            <span class="skill-tag">JSON</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <div class="skill-group-label">Tools & Concepts</div>
+          <div class="skills-grid">
+            <span class="skill-tag">Git / GitHub</span>
+            <span class="skill-tag">OOP</span>
+            <span class="skill-tag">Data Structures</span>
+            <span class="skill-tag">SQLite</span>
+            <span class="skill-tag">Proteus</span>
+            <span class="skill-tag">Algorithms</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── SERVICES ── -->
+    <section id="services">
+      <div class="reveal">
+        <div class="section-tag"></div>
+        <div class="section-title">My Services</div>
+        <p class="section-sub">What I can build for you.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-icon">📱</div>
+          <div class="service-title">Mobile Development</div>
+          <p class="service-desc">
+            Building Android apps with seamless user experiences that engage and
+            retain users — from clean UI to solid architecture.
+          </p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">🌐</div>
+          <div class="service-title">Web Development</div>
+          <p class="service-desc">
+            Designing and building fast, scalable web applications with seamless
+            user experiences and modern, responsive interfaces.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── PROJECTS ── -->
+    <section id="projects">
+      <div class="reveal">
+        <div class="section-tag"></div>
+        <div class="section-title">Key Projects</div>
+        <p class="section-sub">
+          Real-world software delivered with measurable impact.
+        </p>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card reveal">
+          <div class="proj-img-wrap">
+            <img
+              src="telfonek.png"
+              alt="TelFonek Project"
+              onerror="
+                this.style.display = 'none';
+                this.nextElementSibling.style.display = 'flex';
+              "
+            />
+            <div class="proj-img-fallback">
+              <span>🛒</span>
+              <span>TelFonek</span>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-num">01 /</div>
+            <div class="proj-title">TelFonek | Smartphones Web Store</div>
+            <p class="proj-desc">
+              A comprehensive web platform for browsing and purchasing
+              smartphones, offering a smooth and secure user experience with
+              instant search and special offers.
+            </p>
+            <ul class="proj-features">
+              <li>Interactive UI built with HTML, CSS &amp; JavaScript</li>
+              <li>User authentication — login &amp; account creation</li>
+              <li>Instant search with real-time results</li>
+              <li>Dark mode support for enhanced browsing</li>
+            </ul>
+            <div class="proj-tags">
+              <span class="proj-tag">HTML</span>
+              <span class="proj-tag">CSS</span>
+              <span class="proj-tag">JavaScript</span>
+            </div>
+          </div>
+        </div>
+        <div class="project-card reveal">
+          <div class="proj-img-wrap">
+            <img
+              src="gaming_platform.png"
+              alt="Multi-Game Platform"
+              onerror="
+                this.style.display = 'none';
+                this.nextElementSibling.style.display = 'flex';
+              "
+            />
+            <div class="proj-img-fallback">
+              <span>🎮</span>
+              <span>Multi-Game</span>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-num">02 /</div>
+            <div class="proj-title">Multi-Game Platform</div>
+            <p class="proj-desc">
+              Centralized gaming platform supporting 7 interactive games with
+              secure user authentication and player progress tracking.
+            </p>
+            <ul class="proj-features">
+              <li>Supports 7 interactive games in one platform</li>
+              <li>Secure user authentication &amp; progress tracking</li>
+              <li>30% less code redundancy via strict OOP</li>
+              <li>100+ test runs — zero crash reports</li>
+            </ul>
+            <div class="proj-tags">
+              <span class="proj-tag">Java</span>
+              <span class="proj-tag">OOP</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="proj-img-wrap">
+            <img
+              src="amplifier.png"
+              alt="Audio Amplifier"
+              onerror="
+                this.style.display = 'none';
+                this.nextElementSibling.style.display = 'flex';
+              "
+            />
+            <div class="proj-img-fallback">
+              <span>🔊</span>
+              <span>Amplifier</span>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-num">03 /</div>
+            <div class="proj-title">Audio Amplifier</div>
+            <p class="proj-desc">
+              High-fidelity 10W audio amplifier with a custom PCB engineered in
+              Proteus, achieving 98% prototyping success.
+            </p>
+            <ul class="proj-features">
+              <li>10W stable output with &lt;1% THD</li>
+              <li>Custom PCB with 30+ soldered components</li>
+              <li>98% success rate in testing &amp; prototyping</li>
+            </ul>
+            <div class="proj-tags">
+              <span class="proj-tag">Proteus</span>
+              <span class="proj-tag">Hardware</span>
+              <span class="proj-tag">PCB</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── TRAINING ── -->
+    <section id="training">
+      <div class="reveal">
+        <div class="section-tag"></div>
+        <div class="section-title">Training &amp; Courses</div>
+        <p class="section-sub">Hands-on programs that sharpened my skills.</p>
+      </div>
+      <div class="training-list">
+        <div class="training-item reveal">
+          <div class="training-title">Android App Development Track</div>
+          <div class="training-org">
+            DEPI — Digital Egypt Pioneers Initiative
+          </div>
+          <div class="training-date">December 2024 — Present</div>
+          <p class="training-desc">
+            Comprehensive training in modern Android development including
+            Kotlin, Jetpack Compose, and Android architecture components.
+          </p>
+        </div>
+        <div class="training-item reveal">
+          <div class="training-title">Summer Training Program</div>
+          <div class="training-org">Helwan University</div>
+          <div class="training-date">June – August 2025</div>
+          <p class="training-desc">
+            Intensive training covering Embedded Systems (C programming) and Web
+            Development (HTML, CSS, JavaScript, Python).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── EXPERIENCE ── -->
+    <section id="experience">
+      <div class="reveal">
+        <div class="section-tag"></div>
+        <div class="section-title">Experience</div>
+        <p class="section-sub">
+          Where I've applied my skills in the real world.
+        </p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="exp-role">Android Developer Trainee</div>
+            <div class="exp-place">
+              Digital Egypt Pioneers Initiative (DEPI)
+            </div>
+            <div class="exp-date">2025 — Present</div>
+            <p class="exp-detail">
+              Built 3 Android apps in Kotlin · Designed 10+ XML UI screens · 30+
+              practical lab hours in MVVM &amp; API integration
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── EDUCATION ── -->
+    <section id="education">
+      <div class="reveal">
+        <div class="section-tag"></div>
+        <div class="section-title">Education</div>
+        <p class="section-sub">Academic background and achievements.</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="exp-role">B.Sc. Computer &amp; Systems Engineering</div>
+            <div class="exp-place">Helwan University</div>
+            <div class="exp-date">2023 — Present</div>
+            <p class="exp-detail">
+              GPA: 3.1 / 4.0 · Focused on software engineering, data structures,
+              algorithms, and embedded systems.
+            </p>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="exp-role">High School — Science</div>
+            <div class="exp-place">King Fahd School</div>
+            <div class="exp-date">2020 — 2023</div>
+            <p class="exp-detail">Grade: 87%</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CONTACT ── -->
+    <section id="contact">
+      <div class="contact-box reveal">
+        <div class="contact-title">Let's work together</div>
+        <p class="contact-sub">
+          Open for internships in software or mobile development
+        </p>
+        <div class="contact-links">
+          <a class="contact-link" href="mailto:mohamedmamdouh2159@gmail.com"
+            >✉ Email</a
+          >
+          <a
+            class="contact-link"
+            href="https://github.com/mohamedmamdouh2159"
+            target="_blank"
+            >⌥ GitHub</a
+          >
+          <a
+            class="contact-link"
+            href="https://www.linkedin.com/in/mohamed-mamdouh-6405a9299/"
+            target="_blank"
+            >↗ LinkedIn</a
+          >
+          <a class="contact-link" href="tel:+201148662880"
+            >📞 +20 114 866 2880</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
